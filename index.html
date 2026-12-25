@@ -1,6 +1,7 @@
 <h1>Привет</h1>
 <p>Это мой сайт</p>
-<button>Нажми</button>
+
+<button id="button">Нажми</button>
 
 <h1 id="text">Моя надпись</h1>
 
@@ -12,4 +13,10 @@
     }
 </style>
 
-<<script>console.log("s")</script>
+<script>
+    let button = document.getElementById("button");
+
+    button.onclick = function() {
+        document.getElementById("text").textContent = "sss";
+    };
+</script>
